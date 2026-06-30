@@ -4,6 +4,9 @@ import { User } from './users/entities/user.entity';
 import { Goal } from './goals/entities/goal.entity';
 import { ConfigModule, ConfigService } from '@nestjs/config';
 import { UsersModule } from './users/users.module';
+import { AuthModule } from './auth/auth.module';
+import { GoalsService } from './goals/goals.service';
+import { GoalsModule } from './goals/goals.module';
 
 @Module({
 
@@ -23,7 +26,11 @@ import { UsersModule } from './users/users.module';
       }),
     }),
     UsersModule,
+    AuthModule,
+    GoalsModule,
 
   ],
+
+  providers: [GoalsService],
 })
 export class AppModule { }
