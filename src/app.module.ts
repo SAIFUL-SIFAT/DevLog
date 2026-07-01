@@ -31,6 +31,6 @@ import { GoalsModule } from './goals/goals.module';
 
   ],
 
-  providers: [GoalsService],
+  providers: [],
 })
 export class AppModule { }
